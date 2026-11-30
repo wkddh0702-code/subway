@@ -1,0 +1,6 @@
+streamlit	웹 프로그램 구현
+python-dotenv	.env 인증키 파일 읽기
+numpy	수치 계산 및 배열 처리
+pandas	데이터 분석 및 가공
+matplotlib	그래프 시각화
+requests	서울시 공공데이터 API 요청
